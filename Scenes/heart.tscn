@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://qvd0ujtjpsc6"]
+
+[ext_resource type="Texture2D" uid="uid://pt6y3kjt4m8m" path="res://Assets/Sprites/Pixel_heart_red.svg.png" id="1_ilblt"]
+
+[node name="Heart" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.01, 0.01)
+texture = ExtResource("1_ilblt")

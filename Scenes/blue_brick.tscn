@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://bafmv3dgyormv"]
+
+[ext_resource type="Script" path="res://Scripts/blue_brick.gd" id="1_q1hlf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whlfq"]
+size = Vector2(144, 16)
+
+[node name="BlueBrick" type="StaticBody2D"]
+script = ExtResource("1_q1hlf")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -8.0
+offset_right = 72.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.757349, 0.757349, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_whlfq")
